@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+<title>Tab Design for Tern</title>
+<rect width="36" height="36" rx="9" fill="#24203f"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect x="6" y="7" width="24" height="10" rx="3" fill="#bdb4ff"/>
+<circle cx="22.8" cy="11.4" r="2.4" fill="#fff5cc"/>
+<path d="M7 16l7-6 4.3 4 3-1.8 6.4 4.8H9z" fill="#6c59b9"/>
+<path d="M10 15.8l4-3.5 2 2" stroke="#f1edff" fill="none" stroke-width="1.25"/>
+<rect x="6" y="20" width="24" height="9" rx="3" fill="#645288"/>
+<path d="M10 24.5h9" stroke="white" stroke-width="1.9"/>
+<circle cx="25.3" cy="24.5" r="1.4" fill="#ffba8c"/>
+</g></svg>
