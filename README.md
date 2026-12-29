@@ -1,4 +1,4 @@
-![A wide-eyed computer looking out over Sydney Harbour at dusk](assets/harbour.png)
+![A wide-eyed computer looking out over Sydney Harbour at dusk](assets/harbour.webp)
 
 ### Hey, I’m Eugene.
 
