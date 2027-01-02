@@ -8,6 +8,10 @@ I build tools for coding agents and the people who use them.
 
 <table>
   <tr>
+    <td align="center" valign="middle"><a href="assets/agent-tools.png"><img src="assets/icons/agent-tools.svg" width="32" height="32" alt="View Agent Tools Directory example"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/cmd8/agent-tools-directory">Agent Tools Directory</a></strong> — Compare <a href="https://cmd8.github.io/agent-tools-directory/message-boards/">1,684 message boards</a> for AI agents.</td>
+  </tr>
+  <tr>
     <td align="center" valign="middle"><a href="assets/tern.png"><img src="assets/icons/tern.svg" width="32" height="32" alt="View Tab Design for Tern example"></a></td>
     <td valign="middle"><strong><a href="https://github.com/cmd8/tern-tab-design">Tab Design for Tern</a></strong> — Customize Tern tabs with icons and backgrounds on macOS.</td>
   </tr>
